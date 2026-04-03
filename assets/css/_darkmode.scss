@@ -1,0 +1,177 @@
+// Variables de couleurs
+
+$text-dark: rgb(255,255,255);
+$color-base:#5ca7a4;
+$color-bg: #303030;
+$color-abase:#303f9f;
+$color-header: white;
+$color-spanpinkdark:#ff4e8c;
+$color-spanp:#8a376c;
+$color-spanbluedark:#105129;
+$color-spanbdark:#24ca4f;
+$color-greydark:#656363;
+$color-spanreddark:#ad4416;
+$color-spanodark:#ff6f00;
+
+
+
+
+.theme-toggle {
+  display: none;
+}
+
+
+
+.theme-toggle:checked ~ .wrapper {
+    background-color: $color-bg;
+       main {
+            
+            .section1{
+                h2{
+                   color: $color-base;
+                    
+                }
+                p{
+                  color: $text-dark;
+                }
+                .color-h2{
+                  h2{
+                    color: white;
+                    background-color: $color-base;
+                  }
+                }
+            }
+            
+            .section2{
+              h2{
+                color: $color-base;
+              }
+              .article1{
+               
+                h3{
+                  color: $color-base;
+                }
+                .img1{
+                 filter: brightness(0.5);
+                }
+              }
+              
+              div.section-couleur{
+               
+                article{
+                  background-color: $color-bg;
+                  border: 0.1px solid $text-dark;
+                  h3{
+                    color: $color-base;
+                  }
+                }
+              
+              }
+              
+            }
+              
+              .section3{
+                div.grid{
+                      margin-bottom: 5%;
+                 article{
+                   border: 0.5px solid $text-dark;
+                   border-radius: 20px;
+                   .pvideo{
+                      background-color: $color-bg;
+                      border: none;
+                   }
+                   h4{
+                     color: $color-base;
+                   }
+                   p{
+                     color: $text-dark;
+                   }
+                  
+                   
+                 }
+                  
+                  
+                }
+                h3{
+                  color: $color-base;
+                }
+                div h2{
+                  background-color: $color-base;
+                  color: $text-dark;
+                  
+                }
+              }
+            }
+            
+           
+             footer{
+               p{
+                  color: $text-dark;
+               }
+              border-top: 1px solid $text-dark;
+              background-color: $color-bg;
+            } 
+  
+  
+ 
+}
+
+
+
+
+.theme-toggle:checked ~ .wrapper header {
+  background-color: $color-bg;
+  border-bottom: 1px solid white;
+  .icons {
+   
+        display: flex;
+        gap: 0.5em;
+  
+  i {
+    font-size: 28px;
+    color: $color-header;
+    
+  }
+  
+}
+
+}
+
+
+.theme-toggle:checked ~ .wrapper{
+ @media screen and (min-width: 1024px) {
+    
+     
+
+    
+    header {
+           
+           .icons {
+   
+        display: flex;
+        gap: 0.5em;
+  
+  i {
+    font-size: 40px;
+    color: $color-base;
+    
+  }
+           }
+        
+        
+         nav ul li {
+            
+             
+                 a{
+        color: $text-dark;
+        
+    }
+             
+    }
+   
+    
+    
+  }
+}
+}
+ 

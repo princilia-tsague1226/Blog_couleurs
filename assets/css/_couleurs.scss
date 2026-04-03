@@ -1,0 +1,257 @@
+//VARIABLES
+$color-base:#5ca7a4;
+$color-bgr:#998b6b;
+$color-bgv:#092509;
+$color-bg: #303030;
+$color-base:#154968; 
+$color-header: white;
+$color-bg:#9E9E9E;
+$color-black:black;
+$text-align:center;
+$color-bga:#ede7f6;
+$color-green:green;
+$color-orange:orange;
+$color-grey:grey;
+$color-title:#7E57C2;
+
+
+
+
+.theme-toggle:checked ~ .wrapper {
+    
+     
+    .section111{
+        p{
+             color: $color-header;
+        }
+        h2{
+            color: $color-base;
+        }
+       
+    }
+    .section22{
+        color: $color-base;
+        h2{
+             color: $color-base;
+        }
+      img{
+            filter: brightness(0.6);
+      }
+      article{
+          border:1px solid white;
+          background-color:$color-bg;
+          p{
+              color:$color-header;
+          }
+          h3{
+              color:$color-base;
+          }
+      }
+        
+        
+    }
+    .section11{
+      article{
+            background-color:$color-bgr;
+      }
+        p{
+             color: $color-header;
+        }
+        h2{
+            color: $color-header;
+        }
+    }
+    .section4{
+        h3{
+            color: $color-base;
+        }
+        p{
+            color: $color-header;
+        }
+       
+        .article2{
+            border:1px solid white;
+            background-color:$color-bg;
+            h3{
+                color: $color-base;
+            }
+        }
+        img{
+            filter: brightness(0.6);
+        }
+    }
+    .section5{
+        h2{
+            color: $color-header;
+        }
+        p{
+            color: $color-header;
+        }
+    }
+    .section6{
+        article{
+            background-color:$color-bgv;
+        }
+        h2{
+            color: $color-header;
+        }
+        p{
+            color: $color-header;
+        }
+    }
+    .section222{
+        h3{
+            color: $color-base;
+        }
+        
+            
+        
+          p{
+             color: $color-header;
+        }
+        
+        h2{
+            color: $color-base;
+        }
+         
+        ul li{
+            color: $color-base;
+        }
+        
+        
+         .flex1{
+             .article1{
+             border:1px solid white;
+            background-color:$color-bg;
+        }
+         article.article11{
+             border:1px solid white;
+            background-color:$color-bg;
+        }
+        
+        }
+        
+    }
+    footer{
+        p{
+             color: $color-base;
+        }
+        
+    }
+}
+
+
+.container{
+   
+    .section111{
+        h2{
+            font-family:"Rubik", sans-serif;
+            text-align:center;
+            font-size: 24px;
+            color: $color-base;
+        }
+        article{ 
+            margin: 10px 0;
+            text-align: justify;
+            p{
+                font-family:"Rubik", sans-serif;
+                    font-weight:300;
+            color: $color-base;
+            font-size: 16px;
+            text-align: center;
+            line-height: 1.4;
+            
+        }
+       
+        }
+        
+    }
+    .section22{
+        margin-top: 1em;
+        
+        h2{
+            font-family:"Rubik", sans-serif;
+            color: $color-base;
+        
+    }
+        .flex4{
+            gap:1em;
+            display: grid;
+            margin-bottom: 5%; 
+  
+    
+    article{
+        background-color: $color-header;
+        border-radius:20px;
+        display: flex;
+        flex-direction:column;
+        h3{
+            font-family:"Rubik", sans-serif;
+            color:$color-base;
+            font-size: 18px;
+        }
+        img {
+                 border-top-left-radius: 20px;
+                 border-top-right-radius: 20px;
+                 width:100%;
+                 height:200px;
+                 object-fit: cover;
+                 margin-bottom:1em;
+            }
+            div.pos{
+                padding: 0 10px;
+            }
+           
+            
+            
+        }
+   }
+   
+}
+}
+
+
+// Media query pour les tablettes
+@media screen and (min-width: 768px) { 
+    
+    .container{
+        .section22{
+            .flex4{
+                   gap: 1em;
+                   GRID-TEMPLATE-COLUMNS: 1fr 1fr;
+                   GRID-TEMPLATE-ROWS: auto;
+               
+            }
+        }
+    }
+    
+    
+    
+    
+}
+// Media query pour les DESKTOP
+@media screen and (min-width: 1024px) { 
+    
+    .container{
+        .section111{
+        h1{
+          
+            font-size: 24px;
+           
+        }
+        p{
+            font-size: 18px;
+            
+        }
+    }
+        .section22{
+            .flex4{
+                   gap: 1em;
+                   GRID-TEMPLATE-COLUMNS: 1fr 1fr 1fr;
+                   GRID-TEMPLATE-ROWS: auto;
+               
+            }
+        }
+    }
+    
+}

@@ -1,0 +1,287 @@
+$text-align:center;
+$color-bga: wheat;
+$color-green:green;
+$color-orange:orange;
+$color-grey:grey;
+$color-title:#7E57C2;
+$color-base:#154968;
+$color-black:black;
+$color-header:white;
+$text-justify: justify;
+
+
+.container{
+     .section6{
+         
+      article{
+          margin-top: 1EM;
+          PADDING: 10PX 15PX;
+          background-color: $color-green;
+          h2{
+              font-family:"Rubik", sans-serif;
+            font-weight:300;
+              PADDING: 1px;
+              color:$color-header;
+              font-size: 23px;
+              text-align:$text-align;
+          }
+            P{
+                font-family:"Rubik", sans-serif;
+            font-weight:300;
+                color: $color-header;
+              font-size: 19px;
+          }
+        
+      }
+    }
+    
+    
+    
+    
+    
+    .section5{
+        
+          margin-top: 1EM;
+          PADDING: 10PX 15PX;
+          background-color: $color-black;
+          h2{
+              font-family:"Rubik", sans-serif;
+            font-weight:300;
+               PADDING: 2px;
+              color:$color-header;
+              font-size: 22px;
+              text-align:$text-align;
+          }
+      article{
+         
+            P{
+                font-family:"Rubik", sans-serif;
+            font-weight:300;
+                color: $color-header;
+              font-size: 17px;
+          }
+        
+      }
+    }
+     .section11{
+         
+      article{
+          margin-top: 1EM;
+          PADDING: 10PX 15PX;
+          background-color: $color-bga;
+         
+          h2{
+              font-family:"Rubik", sans-serif;
+              color:$color-header;
+              font-size: 28px;
+              text-align: $text-align;
+          }
+            P{
+                font-family:"Rubik", sans-serif;
+            font-weight:300;
+                color:$color-header;
+              font-size: 17px;
+          }
+        
+      }
+    }
+    .section222{
+        h2{
+            font-family:"Rubik", sans-serif;
+            font-size: 25px;
+            color: $color-base;
+            text-align:center;
+        }
+      
+            p{
+                font-family:"Rubik", sans-serif;
+            font-weight:300;
+                font-size: 17px;
+                color: $color-base;
+            }
+        
+        .flex1{
+            gap:1em;
+           display: GRID;
+            GRID-TEMPLATE-COLUMNS: auto;
+            
+            .article1{
+            background-color:white;
+            padding:1em;
+            margin-bottom:1em;
+            color:$color-base;
+            border-radius: 20px;
+            h3{
+                font-family:"Rubik", sans-serif;
+                font-size: 24px;
+            }
+           
+           
+        }
+            .article11{
+                 background-color:white;
+                 padding:1em;
+                 margin-bottom:1em;
+                 color:$color-base;
+                 border-radius: 20px;
+                 h3{
+                      font-family:"Rubik", sans-serif;
+                     font-size: 24px;
+                 }
+                 ul li{
+                     font-family:"Rubik", sans-serif;
+                     font-weight:300;
+                     font-size: 20px;
+                 }
+                 
+            }
+        }
+        
+    }
+    .section4{
+        margin-bottom: 1em;
+        h3{
+            font-family:"Rubik", sans-serif;
+            font-size: 24px;
+            text-align:center;
+            color:$color-base;
+        }
+        article{
+            p{
+                font-family:"Rubik", sans-serif;
+            font-weight:300;
+                color:$color-base;
+                text-align:center;
+            }
+        }
+        .flex2{
+            gap: 1em;
+            display: grid;
+            .article2{
+                background-color: white;
+                border-radius: 20px;
+                .pos{
+                     padding: 0 10PX;
+                }
+                h3{ 
+                    font-family:"Rubik", sans-serif;
+                    text-align: start;
+                    font-size:20px;
+                    color: $color-base;
+                }
+                img{
+                    width: 100%;
+                    HEIGHT: 78%;
+                    border-top-left-radius: 20px;
+                    border-top-right-radius: 20px;
+                }
+            }
+        }
+    }
+}
+
+// Media query pour les tablettes
+@media screen and (min-width: 768px) {
+    
+    .container{
+        
+        .section222{
+            
+            .flex1{
+                   gap: 1em;
+                   GRID-TEMPLATE-COLUMNS: 1fr 1fr;
+         
+            
+        }
+            
+        }
+        
+        .section4{
+            div.flex2{
+                gap: 1em;
+                GRID-TEMPLATE-COLUMNS: 1fr 1fr 1fr ;
+            }
+            
+            
+        }
+        
+    
+    }
+
+    
+}
+    
+// Media query pour les DESKTOP
+@media screen and (min-width: 1024px) { 
+    .container{
+        .section11{
+         
+      article{
+            
+          h1{
+               font-size: 22px;
+          }
+          background-color: $color-bga;
+            P{
+              text-align: justify;
+              font-size: 18px;
+          }
+        
+      }
+    }
+        .section222{
+              display: flex;
+            flex-direction: column;
+            
+             h2{
+                font-size: 26px;
+                 
+             }
+             
+            p{
+                font-size: 21px;
+                
+            }
+        
+          
+            .flex1{
+              display: flex;
+              flex-direction: column;   
+            }
+        }
+        
+        
+        
+        .flex3{
+             display: flex;
+             gap: 1em;
+             align-items: flex-start;
+             justify-content: center;
+            
+            
+        }
+          .section4{
+              
+              h2{
+                  font-size: 24px;
+              }
+        
+        h3{
+            font-size: 24px;
+        }
+        article{
+            p{ 
+                  text-align: justify;
+                 font-size: 21px;
+            }
+        }
+    
+    }
+    }
+    
+    
+}
+    
+
+
+
